@@ -1,0 +1,290 @@
+head {
+    margin: 0px;
+}
+
+body {
+    background-color: #FFFFFF;
+    margin: 0px;
+}
+
+header {
+    width: 1397px;
+    height: 112px;
+    margin: 0px auto 0px;
+    border: solid black 1px;
+    display: flex;
+    align-items: center;
+}
+
+.backBtn {
+    width: 157px;
+    height: 52px;
+    margin: 30px 48px 30px 22px;
+    background-color: #FB4B4D;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    display: flex;
+}
+
+.storySpan {
+    width: 144px;
+    height: 52px;
+    margin: 30px 56px 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21.6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+
+}
+
+.shopSpan {
+    width: 144px;
+    height: 52px;
+    margin: 30px 27.34px 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21.6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.headerLogo {
+    width: 199.25px;
+    height: 70px;
+    margin: 21.16px 19.41px 20.84px 0px;
+    display: flex;
+}
+
+.redCircle {
+    background-color: #FB4B4D;
+    width: 17px;
+    height: 17px;
+    border: solid black 1px;
+    border-radius: 180px;
+    margin: 26.84px 30px 26.16px 21.66px;
+}
+
+.perpleCircle {
+    background-color: #8B83F6;
+    width: 17px;
+    height: 17px;
+    border: solid black 1px;
+    border-radius: 180px;
+    margin: 26.84px 22.59px 26.16px 30px;
+}
+
+.contactSpan {
+    width: 160px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21.6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 30px 31px 30px 0px;
+}
+
+.wholesaleSpan {
+    width: 177px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21.6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 30px 39px 30px 0px;
+}
+
+.cloneBtn {
+    width: 144px;
+    height: 52px;
+    background-color: #FB4B4D;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    display: flex;
+    margin: 30px 29px 30px 0px;
+}
+
+.firstBlock {
+    height: 989px;
+    width: 1397px;
+    border: solid black 1px;
+    border-top: none;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+}
+
+.leftContainer {
+    width: 697.390625px;
+    height: 989px;
+    display: flex;
+    flex-direction: column;
+    border-right: solid black 1px;
+}
+
+.logoContainer {
+    width: 697.390625px;
+    height: 424.625px;
+    border-bottom: solid black 1px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logoPic {
+    position: absolute;
+}
+
+.moveBar {
+  width: 697.39px;
+  height: 78px; 
+  overflow: hidden;
+  border-bottom: 1px solid black;
+  position: relative;
+}
+
+
+.marquee {
+  display: flex;
+  width: calc(200%); 
+  animation: scroll 4s linear infinite;
+  margin-top: 25px;
+}
+
+.content {
+  display: flex;
+}
+
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+  min-width: 697.39px; 
+  white-space: nowrap;
+}
+
+
+
+.bar span {
+  width: 262px;
+  height: 26px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 25.92px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.leftPicture {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 487px;
+}
+
+.rightContainer {
+    display: flex;
+    flex-direction: column;
+    width: 697px;
+} 
+
+.leftTitle {
+    width: 697px;
+    height: 233px;
+    border-bottom: solid black 1px;
+}
+
+.leftTitle > h3 {
+    width: 536px;
+    height: 194px;
+    margin: 24px 80px 15px 81px;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 58px;
+    line-height: 64.51px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.rightPicture {
+    width: 697px;
+    height: 746px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.secondBlock {
+    width: 1397px;
+    height: 273px;
+    border-left: solid black 1px;
+    border-right: solid black 1px;
+    border-bottom: solid black 1px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.secondContent {
+    display: flex;
+    flex-direction: row;
+    gap: 51px;
+    margin: 59px 29px 58px 29px;
+    width: 1337px;
+    height: 156px;
+    position: absolute;
+    align-items: center;
+}
+
+.secondContent > h3 {
+    width: 785px;
+    height: 146px;
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 65px;
+    line-height: 72.58px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-transform: uppercase;
+}
